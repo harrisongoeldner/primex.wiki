@@ -20,14 +20,16 @@ Primex is currently in active development and current a number of features aren'
 
 The status of developing features can be found at the Project page for [2.0.x-beta](/harrisongoeldner/primex/projects/4)
 
+
+
 ## Compatibility
+```
+**Python**: 3.x
 
-Python: 3.x
+**Operating System:** SystemWindows, macOS, and Linux
 
-Windows, macOS, and Linux
-
-Processor: Recommended Intel i5 or Ryzen 5 and higher
-
+**Processor:** Recommended Intel i5 or Ryzen 5 and higher
+```
 ## Support
 
 Having an issue? Raise an issue on [Github](https://github.com/harrisongoeldner/primex/issues).
