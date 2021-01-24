@@ -1,1 +1,1 @@
-Welcome to the primex wiki!
+Welcome to the [Primex](/primex)
