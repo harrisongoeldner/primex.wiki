@@ -30,6 +30,10 @@ The status of developing features can be found at the Project page for [2.0.x-be
 
 **Processor:** Recommended Intel i5 or Ryzen 5 and higher
 
+## Installation
+
+See the [Installation Guide] for help
+
 ## Support
 
 Having an issue? Raise an issue on [Github](https://github.com/harrisongoeldner/primex/issues).
