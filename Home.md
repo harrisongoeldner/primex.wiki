@@ -1,3 +1,5 @@
-Welcome to the [Primex](/) Wiki!
+Welcome to the [Primex](/harrisongoeldner/primex) Wiki!
 
-Primex is a "Prime Number Finder with Dropbox Abilities." It takes an 
+Primex is a "Prime Number Finder with Dropbox Abilities."
+
+![Primex Program](/docs/images/Screen Shot 2021-01-23 at 5.46.04 PM.png)
