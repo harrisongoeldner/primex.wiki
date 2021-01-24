@@ -8,7 +8,7 @@ Primex is designed to simplify prime number calculation by automatically optimiz
 
 Primex is currently in active development and current a number of features aren't available yet. Below is a complete list:
 
-&nbsp;&nbsp;❌&nbsp;&nbsp; Auto installation
+❌ Auto installation
 
 &nbsp;&nbsp;✅&nbsp;&nbsp; Prime number finder
 
