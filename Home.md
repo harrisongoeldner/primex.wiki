@@ -32,7 +32,7 @@ The status of developing features can be found at the Project page for [2.0.x-be
 
 ## Installation
 
-See the [Installation Guide] for help
+See the [[Installation]] for help
 
 ## Support
 
