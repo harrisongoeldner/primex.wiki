@@ -4,11 +4,11 @@ Primex is designed to simplify prime number calculation by automatically optimiz
 
 ![Primex Program](https://github.com/harrisongoeldner/primex/blob/master/docs/images/Screen%20Shot%202021-01-23%20at%205.46.04%20PM.png?raw=true)
 
-## Features hi
+## Features
 
 Primex is currently in active development and current a number of features aren't available yet. Below is a complete list:
 
-* [ ] Auto installation
+&nbsp; &nbsp; Auto installation
 
 * [x] Prime number finder
 
