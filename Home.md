@@ -10,15 +10,15 @@ Primex is designed to simplify prime number calculation by automatically optimiz
 
 Primex is currently in active development and current a number of features aren't available yet. Below is a complete list:
 
-*   ❌ Auto installation
+* [ ] Auto installation
 
-*   ✅ Prime number finder
+* [x] Prime number finder
 
-*   ❌ System optimizer
+* [ ] System optimizer
 
-*   ✅ CSV Support
+* [x] CSV Support
 
-*   ✅ Dropbox Support
+* [x] Dropbox Support
 
 The status of developing features can be found at the Project page for [2.0.x-beta](/harrisongoeldner/primex/projects/4)
 ***
