@@ -1,3 +1,6 @@
+
+***
+
 # Welcome to the [Primex](/harrisongoeldner/primex) Wiki!
 
 Primex is designed to simplify prime number calculation by automatically optimizing for the current computer and uploading to Dropbox.
