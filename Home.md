@@ -8,14 +8,14 @@ Primex is designed to simplify prime number calculation by automatically optimiz
 
 Primex is currently in active development and current a number of features aren't available yet. Below is a complete list:
 
-&nbsp; &nbsp; Auto installation
+&nbsp;&nbsp;❌&nbsp;&nbsp; Auto installation
 
-* [x] Prime number finder
+&nbsp;&nbsp;✅&nbsp;&nbsp; Prime number finder
 
-* [ ] System optimizer
+&nbsp;&nbsp;❌&nbsp;&nbsp; System optimizer
 
-* [x] CSV Support
+&nbsp;&nbsp;✅&nbsp;&nbsp; CSV Support
 
-* [x] Dropbox Support
+&nbsp;&nbsp;✅&nbsp;&nbsp; Dropbox Support
 
 The status of developing features can be found at the Project page for [2.0.x-beta](/harrisongoeldner/primex/projects/4)
